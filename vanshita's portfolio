@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vanshita Dagur — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#050405; /* near-black */
+      --muted:#9b968f;
+      --accent:#d4af37; /* gold */
+      --card:#0b0b0b;
+      --glass: rgba(255,255,255,0.03);
+      --max-width:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:#fff}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max-width);margin:0 auto;padding:32px}
+    /* Header / Hero */
+    header{padding:40px 0;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:20px;align-items:center}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(180deg,#111,#000);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--accent);font-size:20px}
+    .title{line-height:1}
+    .title h1{margin:0;font-size:22px;letter-spacing:0.2px}
+    .title p{margin:2px 0 0;color:var(--muted);font-size:13px}
+    nav{display:flex;gap:14px;align-items:center}
+    .btn{padding:10px 14px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.04);font-weight:600}
+    .btn.primary{background:linear-gradient(90deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));border:1px solid rgba(212,175,55,0.18);color:var(--accent)}
+
+    /* Hero card */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:40px 0}
+    .bio{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:14px;padding:28px}
+    .bio h2{margin:0 0 8px;font-size:20px}
+    .bio p{margin:0 0 12px;color:var(--muted);line-height:1.6}
+    .cta{display:flex;gap:12px;margin-top:12px}
+    .socials{display:flex;gap:8px;margin-top:18px}
+    .socials a{padding:8px;border-radius:8px;background:rgba(255,255,255,0.02);font-size:13px}
+
+    .portrait{width:100%;height:100%;min-height:320px;border-radius:14px;background:#111;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+    .portrait small{display:block;color:var(--muted);font-size:12px;margin-top:8px}
+
+    /* Sections */
+    section{margin-top:30px}
+    .section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+    .section-head h3{margin:0;font-size:16px}
+    .muted{color:var(--muted);font-size:13px}
+
+    /* Gallery */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .card{background:var(--card);border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .card img{width:100%;height:220px;object-fit:cover;display:block}
+    .card .cap{padding:10px;font-size:13px;color:var(--muted)}
+
+    /* Achievements */
+    .ach-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .ach{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    .ach ul{margin:0;padding-left:18px;color:var(--muted)}
+
+    /* Skills */
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{background:rgba(255,255,255,0.02);padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,0.03);font-weight:600;color:var(--muted)}
+
+    /* Contact */
+    .contact{display:flex;gap:12px;align-items:center}
+    .contact a{padding:12px 16px;border-radius:12px;background:var(--accent);color:#111;font-weight:700}
+
+    footer{margin:48px 0;color:var(--muted);font-size:13px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .ach-grid{grid-template-columns:1fr}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      nav{width:100%;justify-content:flex-end}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">VD</div>
+        <div class="title">
+          <h1>Vanshita Dagur</h1>
+          <p>Lifestyle & Fashion Content Creator • Photographer • Visual Storyteller</p>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#photography">Photography</a>
+        <a class="btn" href="#work">Content</a>
+        <a class="btn" href="#achievements">Achievements</a>
+        <a class="btn primary" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="bio">
+          <h2>About</h2>
+          <p>I’m Vanshita — a professional content creator and award-winning photographer specializing in lifestyle, fashion, and aesthetic storytelling. I create visuals that blend cinematic composition with authentic emotion to build memorable brand experiences and personal narratives.</p>
+          <p class="muted">I combine technical precision, creative direction, and digital strategy to deliver content that engages and converts. Open to brand collaborations, creative projects, and photography commissions.</p>
+
+          <div class="cta">
+            <a class="btn primary" href="https://www.instagram.com/lifewithvanshi13/" target="_blank">Instagram</a>
+            <a class="btn" href="https://www.youtube.com/@LifeWithVanshi" target="_blank">YouTube</a>
+          </div>
+
+          <div class="socials">
+            <a href="mailto:contact@lifewithvanshi.com">contact@lifewithvanshi.com</a>
+            <a href="#contact">Hire Me</a>
+          </div>
+        </div>
+
+        <div class="portrait">
+          <div>
+            <div style="width:220px;height:220px;border-radius:12px;background:linear-gradient(180deg,#222,#0b0b0b);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:var(--muted)">Portrait / Banner</div>
+            <small>Replace this with a high-resolution portrait (recommended 1200×1200)</small>
+          </div>
+        </div>
+      </section>
+
+      <section id="photography">
+        <div class="section-head">
+          <h3>Photography — Selected Work</h3>
+          <div class="muted">Portrait • Lifestyle • Fashion</div>
+        </div>
+        <div class="grid">
+          <!-- Replace src with real images: /assets/photo1.jpg -->
+          <div class="card"><img src="https://via.placeholder.com/800x600?text=Photo+1" alt="photo1"><div class="cap">Winner — DU Inter-College Photography</div></div>
+          <div class="card"><img src="https://via.placeholder.com/800x600?text=Photo+2" alt="photo2"><div class="cap">Fashion Aesthetic Shoot</div></div>
+          <div class="card"><img src="https://via.placeholder.com/800x600?text=Photo+3" alt="photo3"><div class="cap">Portrait — Emotional Capture</div></div>
+          <div class="card"><img src="https://via.placeholder.com/800x600?text=Photo+4" alt="photo4"><div class="cap">Lifestyle — Street Mood</div></div>
+          <div class="card"><img src="https://via.placeholder.com/800x600?text=Photo+5" alt="photo5"><div class="cap">Editorial — Fashion Frame</div></div>
+          <div class="card"><img src="https://via.placeholder.com/800x600?text=Photo+6" alt="photo6"><div class="cap">Competition Entry — 1st Place</div></div>
+        </div>
+      </section>
+
+      <section id="work">
+        <div class="section-head">
+          <h3>Content Creation</h3>
+          <div class="muted">Short-form video • Reels • Brand campaigns</div>
+        </div>
+        <div class="card" style="padding:18px;margin-bottom:12px">
+          <p class="muted">I create concept-driven content for lifestyle and fashion brands, from ideation and storyboarding to filming, editing and distribution. I focus on producing engaging short-form videos and photo series that match brand tone and audience behaviour.</p>
+
+          <!-- Embed YouTube preview -->
+          <div style="margin-top:14px">
+            <iframe width="100%" height="360" src="https://www.youtube.com/embed?listType=user_uploads&list=LifeWithVanshi" frameborder="0" allowfullscreen style="border-radius:8px;background:#000"></iframe>
+            <div class="cap">YouTube Channel — LifeWithVanshi</div>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-top:18px">
+          <h3>Selected Projects</h3>
+          <div class="muted">Collaborations • Internships • Media</div>
+        </div>
+        <div class="ach-grid">
+          <div class="ach">
+            <strong>Voice of Red Hackle — Videographer</strong>
+            <p class="muted">Selected as videographer for NCC media coverage and events.</p>
+          </div>
+          <div class="ach">
+            <strong>Digital Marketing Internship</strong>
+            <p class="muted">Hands-on experience in digital strategy, content scheduling, and analytics.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements">
+        <div class="section-head">
+          <h3>Achievements</h3>
+          <div class="muted">Awards • Competitions • Notable participations</div>
+        </div>
+        <div class="ach-grid">
+          <div class="ach">
+            <ul>
+              <li>1st – Photography & Videography (Delhi University inter‑college competitions: Miranda House, Hansraj, GB Pant, SGTB Khalsa, Zakir Hussain, PGDAV)</li>
+              <li>1st – Commerce Quiz; 3rd – Economics Quiz; 2nd – Poster Making</li>
+              <li>Digital Marketing Internship; Selected as Videographer — Voice of Red Hackle</li>
+            </ul>
+          </div>
+          <div class="ach">
+            <ul>
+              <li>NCC — A Certificate; Participant: Independence Day Camp 2023; PM Rally 2023</li>
+              <li>Bronze Medal — Athletics (3rd Standard); Represented school in Belly Dance (7th)</li>
+              <li>Participant — English & Science Olympiads</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-head">
+          <h3>Skills & Tools</h3>
+          <div class="muted">What I bring to a project</div>
+        </div>
+        <div class="skills">
+          <div class="chip">Photography</div>
+          <div class="chip">Videography</div>
+          <div class="chip">Content Strategy</div>
+          <div class="chip">Adobe Lightroom</div>
+          <div class="chip">Premiere Pro</div>
+          <div class="chip">Digital Marketing</div>
+          <div class="chip">Creative Direction</div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-head">
+          <h3>Contact</h3>
+          <div class="muted">Let’s collaborate — I’m open for projects & partnerships</div>
+        </div>
+        <div class="card" style="padding:18px;display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <p style="margin:0">Email for inquiries and bookings:</p>
+            <p style="margin:4px 0 0;font-weight:700">contact@lifewithvanshi.com</p>
+            <p class="muted" style="margin-top:6px">Or reach via Instagram DMs for faster response.</p>
+          </div>
+          <div class="contact">
+            <a href="mailto:contact@lifewithvanshi.com">Email</a>
+            <a class="btn" href="https://www.instagram.com/lifewithvanshi13/" target="_blank">Instagram</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Vanshita Dagur — Portfolio • Built for creatives
+    </footer>
+  </div>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Note: Replace placeholder images with real photos and certificates in /assets/ folder.
+    // Image dimensions recommendation: 1200px wide for banners; 800x600 for gallery images.
+  </script>
+</body>
+</html>
